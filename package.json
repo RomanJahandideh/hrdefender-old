@@ -1,0 +1,19 @@
+{
+  "name": "hrdefender",
+  "version": "1.0.0",
+  "description": "مدافع · Human Rights Defender: bilingual (Persian/English) journal website for hrdefender.org",
+  "scripts": {
+    "build": "node build.mjs",
+    "start": "node build.mjs --serve"
+  },
+  "license": "UNLICENSED",
+  "type": "module",
+  "devDependencies": {
+    "@fontsource-variable/source-sans-3": "^5.3.1",
+    "@fontsource-variable/source-serif-4": "^5.3.1",
+    "@fontsource/libre-baskerville": "^5.3.0",
+    "@fontsource/noto-naskh-arabic": "^5.3.0",
+    "vazirmatn": "^33.0.3"
+  },
+  "private": true
+}
